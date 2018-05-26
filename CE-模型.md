@@ -3,7 +3,7 @@ paddlepaddle代码库merge时，会触跑CE模型。 与前一次的评价指标
 
 
 ## 接入方法
-### 环境准备
+### 运行环境
 安装python3.4及以上版本， 以及xonsh  
 git clone https://github.com/PaddlePaddle/continuous_evaluation continuous_evaluation  
 cd continuous_evaluation  
