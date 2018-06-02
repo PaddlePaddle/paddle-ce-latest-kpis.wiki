@@ -21,6 +21,9 @@ git clone https://github.com/PaddlePaddle/paddle-ce-latest-kpis tasks
 在模型目录增加continuous_evaluation.py， 在里面设置支持的评价指标和其阈值  
 目前支持的评价指标有， 精确度：acc， 损失函数：cost，耗时：duration
 
+注意:
+1. 此脚本运行环境为python3. 
+1. 变量tracking_kpis为必需变量, 会被CE系统import和分析.
 
 示例
 ```python
