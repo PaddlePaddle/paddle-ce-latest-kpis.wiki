@@ -24,9 +24,9 @@ ce_runner.py中创建log_processor用于收集测试过程中的数据作为metr
 
 ## 如何添加新的分布式测试
 仿照vgg16_aws_dist, 目前此目录下的fluid_benchmark_for_aws已经包含了machine_translation, mnist, resnet, stacked_dynamic_lstm, vgg, 在continuous_evaluation.py里面, 添加或更新cluster_specs里面配置, 数组内每一个元素按顺序分别代表: test_name, batch_size, trainer_count, gpus_per_trainer_count, pserver_count.
-所以如果要添加一个8 trainer, 每个trainer 2 GPU, 4 pserver, 的mnist测试就可以添加如下元素
+所以如果要添加一个batch_size 64, 8 trainer, 每个trainer 2 GPU, 4 pserver, 的mnist测试就可以添加如下元素
 ``` python
-["mnist", 8, 2, 4]
+["mnist", 64, 8, 2, 4]
 ```
 如果要目前fluid_benchmark_for_aws不存在的model, 请仿照fluid_benchmark_for_aws/models下面的model文件来创建新的model.
 
